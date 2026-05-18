@@ -1,0 +1,16 @@
+<div class="container mt-5">
+  <div class="container">
+    <div class="card mb-4">
+      <div class="card-header">
+        <h4 class="my-0 font-weight-normal">Weathers96</h4>
+      </div>
+      <div class="card-body">
+        <p class="lead">Dial up and get the forecast like it's 1996!</p>
+      </div>
+    </div>
+  </div>
+
+  <%= render "form", weather_forecast: @weather_forecast %>
+
+  <%= turbo_frame_tag "your_forecast" %>
+</div>

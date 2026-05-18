@@ -8,7 +8,9 @@ Rails.application.routes.draw do
   # Render dynamic PWA files from app/views/pwa/* (remember to link manifest in application.html.erb)
   # get "manifest" => "rails/pwa#manifest", as: :pwa_manifest
   # get "service-worker" => "rails/pwa#service_worker", as: :pwa_service_worker
+  resources :weather_forecasts, only: [:index]
+  post "weather_forecasts/find_by_zip", to: "weather_forecasts#find_by_zip"
 
   # Defines the root path route ("/")
-  # root "posts#index"
+  root "weather_forecasts#index"
 end
