@@ -25,3 +25,5 @@ Things you may want to cover:
 
 bin/rails db:setup
 bin/rails db:prepare
+
+Note re use of kwargs
