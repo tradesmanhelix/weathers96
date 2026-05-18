@@ -8,6 +8,7 @@ This application accepts a US zip code as input and displays the weather for tha
 - Rails 8.1.3
 - SQLite3
 - Solid Cache, Cable, and Queue (using SQLite3)
+- [Win95.CSS](https://alexbsoft.github.io/win95.css/) and [Bootstrap](https://getbootstrap.com/)
 
 ## Set Up
 Before you begin, ensure that SQLite3 is installed: https://sqlite.org
