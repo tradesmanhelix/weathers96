@@ -15,17 +15,17 @@ RSpec.describe WorldWeatherOnlineApi::WeatherByZipCodeClient do
   describe "#get_forecast_for_zip_code" do
     it "fetches weather JSON and parses it to a WeatherForecast object" do
       expect(mock_faraday).to receive(:get)
-        .with(/\/premium\/v1\/weather.ashx/, any_args)
+        .with(%r{/premium/v1/weather.ashx}, any_args)
         .and_return(mock_response)
 
-      result = described.get_forecast_for_zip_code(zip_code: 12345)
+      result = described.get_forecast_for_zip_code(zip_code: 12_345)
 
       expect(result).to have_attributes(
         current_temp: "78",
         temp_unit: "fahrenheit",
         today_high: "95",
         today_low: "62",
-        zip_code: 12345,
+        zip_code: 12_345,
       )
     end
   end

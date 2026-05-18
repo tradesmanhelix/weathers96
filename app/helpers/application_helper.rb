@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 module ApplicationHelper
   def form_error_notification(object)
     return unless object&.errors&.any?

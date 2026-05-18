@@ -1,7 +1,7 @@
 # Weathers96 README
 This application accepts a US zip code as input and displays the weather for that zip code in a retro Windows UI.
 
-![See it in action](docs/recording.webm)
+![See it in action](docs/recording.gif)
 
 ## Technologies
 - Ruby 4.0.4

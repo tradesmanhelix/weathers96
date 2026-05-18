@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-RSpec.describe "weather forecast search", type: :system, js: true do
+RSpec.describe "weather forecast search", :js, type: :system do
   let(:mock_forecast_repo) { instance_double(Repository::WeatherForecastRepository) }
   let(:latest_forecast) { build(:weather_forecast) }
   let(:cached_forecast) { build(:weather_forecast, fresh_data: false) }
