@@ -1,6 +1,11 @@
 # Weathers96 Architecture Overview
 
-## Overview: Requesting Weather for a Zip
+## Overview
+When a user requests the weather for a valid US zip code, the application uses the repository design pattern to fetch the zip code.
+
+The repository checks if it has a cached entry for the given zip code and if so it returns the cached entry; otherwise, it reaches out to its weather API and fetches a WeatherForecast for the provided zip code.
+
+## In Action: Requesting Weather for a Zip
 Tracing a request for a zip code's weather is a great way to get an overview of/feel for the way the app is designed.
 ```
 browser -> localhost:3000
