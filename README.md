@@ -43,4 +43,4 @@ NOTE: The system specs use Firefox per the config in `spec/support/capybara.rb`.
 >     - Linux: `/home/$USER/.local/bin/geckodriver`
 
 ## Next Steps
-- Read about the architecture of this app in `docs/architecture_overview.md`
+- Read about the architecture of this app in [`docs/architecture_overview.md`](docs/architecture_overview.md).
